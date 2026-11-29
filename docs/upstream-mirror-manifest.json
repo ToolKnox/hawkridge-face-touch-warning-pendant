@@ -1,0 +1,252 @@
+{
+ "kind": "github",
+ "repo": "https://github.com/nasa-jpl/Pulse",
+ "commit": "fce01c468cf02fd7ee8228c4ae1d543a7125a3a5",
+ "tree": "5b29ae4d6394c234444f8f5d35db8883d39c7147",
+ "commit_date": "2020-08-12T18:30:04Z",
+ "files": [
+  {
+   "path": "CAD/Components/2032_battery.STL",
+   "bytes": 298684,
+   "git_blob_sha": "d13cd5c0626b50dcc9fe52119f39cd5a4cb356f0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c2b86367841d004cf9aeda4f9c0c306f332822a4f56e8cfa33d007e3ce6f44c8"
+  },
+  {
+   "path": "CAD/Components/Battery_receptacle.STL",
+   "bytes": 43384,
+   "git_blob_sha": "11572476368e5be77056d9bacf137a570b086479",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f6bdda127c0c6624295b25db8bf2a992fe4c526ac1c024dfabb76949228c871b"
+  },
+  {
+   "path": "CAD/Components/Switch.STL",
+   "bytes": 2284,
+   "git_blob_sha": "9d7de9cb1eb1e329ece9bdc7ea33f3d47f184e61",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0543a7f25829c91635862c5fbb82eddf81c0a68a8d282e119691ad1a81b1081d"
+  },
+  {
+   "path": "CAD/Components/Vibrator_motor.STL",
+   "bytes": 12384,
+   "git_blob_sha": "dfa8f126334cd0c62c43e97909f5a36015536fdb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4190bf04b6aa08bb48765fe1357a68e1c31ba8a11662d734e8cec26ac997a636"
+  },
+  {
+   "path": "CAD/Components/desktop.ini",
+   "bytes": 244,
+   "git_blob_sha": "3a4e71b7226fb57ef3d9c42f0bf32c9af36f43aa",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b23e21a47c8d71a2b5d8d96b8ecd11283e8261c2f600cf55acff608139df1501"
+  },
+  {
+   "path": "CAD/Components/pololu-38-khz-ir-proximity-sensor.STL",
+   "bytes": 647684,
+   "git_blob_sha": "ef644d9ec48c87ce824d79a82c61952295b08013",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7771f1d8b009a94ef9948b6480426a0daaaff19965a1081fb61aef8c2ebb9e7d"
+  },
+  {
+   "path": "CAD/Housing/FDM/Bottom Cover, PULSE - FDM.stl",
+   "bytes": 665084,
+   "git_blob_sha": "7dd9cda8a2807b8f3c9b1839984d32a04eb87baa",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "88b039683138991688a6f84b1a3f459ff0c753a46a5fae8e7176d70e2d484b07"
+  },
+  {
+   "path": "CAD/Housing/FDM/Top Cover, PULSE - FDM.stl",
+   "bytes": 568284,
+   "git_blob_sha": "4f4c2a22d0d4ea7ae86b2c2403761ba543c66e21",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6242c855e4aa0ef2aafc9cf9773aec5588227abfa8bba3057f5dd0c31f55a331"
+  },
+  {
+   "path": "CAD/Housing/FDM/desktop.ini",
+   "bytes": 244,
+   "git_blob_sha": "3a4e71b7226fb57ef3d9c42f0bf32c9af36f43aa",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b23e21a47c8d71a2b5d8d96b8ecd11283e8261c2f600cf55acff608139df1501"
+  },
+  {
+   "path": "CAD/Housing/SLA/Bottom Case, PULSE - SLA.stl",
+   "bytes": 7203784,
+   "git_blob_sha": "615f133c320f15ca98d4d608a5fa937096551fdc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "27ad74cdcfdea87879b95de75a47fc8caafa2039e6ae193ec1a8c21ca68efa37"
+  },
+  {
+   "path": "CAD/Housing/SLA/Top Case, PULSE - SLA.stl",
+   "bytes": 9070584,
+   "git_blob_sha": "2c0798167f8c3c24876755f7103ba803971bfa53",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6c5fd8f00c8500ab73f2ebe91ab448b026aa96f2d628c3c612940358e2e20e03"
+  },
+  {
+   "path": "CAD/Housing/SLA/desktop.ini",
+   "bytes": 244,
+   "git_blob_sha": "3a4e71b7226fb57ef3d9c42f0bf32c9af36f43aa",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b23e21a47c8d71a2b5d8d96b8ecd11283e8261c2f600cf55acff608139df1501"
+  },
+  {
+   "path": "CAD/Housing/desktop.ini",
+   "bytes": 244,
+   "git_blob_sha": "3a4e71b7226fb57ef3d9c42f0bf32c9af36f43aa",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b23e21a47c8d71a2b5d8d96b8ecd11283e8261c2f600cf55acff608139df1501"
+  },
+  {
+   "path": "CAD/desktop.ini",
+   "bytes": 246,
+   "git_blob_sha": "f585b29544cd53993cf8b796317623a16623446c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "404b905f5dc6a9b1bef20098e9a7f005b0b8e81ac580f07d45e7afb9480ea97f"
+  },
+  {
+   "path": "Images/Circuit_Diagram.jpg",
+   "bytes": 38276,
+   "git_blob_sha": "2ee33738cb75d7fe520d50158679ad1bff959e8c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b154aa893c745fc1bc751db9833f5c2847eeba44c419e327f2c87b8b5a36ec45"
+  },
+  {
+   "path": "Images/Materials_Required.jpg",
+   "bytes": 165858,
+   "git_blob_sha": "c9eff9b276463470e1ef05889e12f3a7ed2e5b51",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0ca775e8c11a7fe2e361c48d58fd859f6b6e3ae89963cd43357061b581edf685"
+  },
+  {
+   "path": "Images/Misc/GitHub_Video_Thumbnail.jpg",
+   "bytes": 86344,
+   "git_blob_sha": "c696fd8fcb625dffc08d05857d73650da7be6139",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c58b77a05b2decf2c0e30ec83400232a931e9aa08e1467f4aac04d4a516622ad"
+  },
+  {
+   "path": "Images/Misc/NASA_JPL_LOGO.jpg",
+   "bytes": 14499,
+   "git_blob_sha": "fea2c0f16e731ba7e8b757e656a6fcb66c6a2564",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ef8b014b60e3452529df0e500d80686bf159b87c982376f58e1fceaac6821cbd"
+  },
+  {
+   "path": "Images/Misc/desktop.ini",
+   "bytes": 246,
+   "git_blob_sha": "f585b29544cd53993cf8b796317623a16623446c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "404b905f5dc6a9b1bef20098e9a7f005b0b8e81ac580f07d45e7afb9480ea97f"
+  },
+  {
+   "path": "Images/assembly_step_1.jpg",
+   "bytes": 22589,
+   "git_blob_sha": "88abaf6ecd83983066f8390c3721808473696a31",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c3a1e9727d1d8340e9d1add2e2b2ba2647a90d43d33b8194e9071c2cc79cff66"
+  },
+  {
+   "path": "Images/assembly_step_10.jpg",
+   "bytes": 23753,
+   "git_blob_sha": "f2edc095b6ff42718971c9349778570d9b99b36e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7e05d208adabeca8ab412a4e135c8594f265eaff23012bce6c52997c266af21a"
+  },
+  {
+   "path": "Images/assembly_step_11.jpg",
+   "bytes": 187138,
+   "git_blob_sha": "358391a80bd92a24e6c02d2c0814eb4189102a91",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "062945f83ddd86e49165f19dffb146afb57f1ac6e77f02acda1f14d417d98c5c"
+  },
+  {
+   "path": "Images/assembly_step_2.jpg",
+   "bytes": 324372,
+   "git_blob_sha": "5b5072702e845e0d7f2e1ef6b2315edb492e839f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f389a2cad87d0d84fcfde69208420164e98542d26ea15a8c66b1afc52d03cd49"
+  },
+  {
+   "path": "Images/assembly_step_5.jpg",
+   "bytes": 21730,
+   "git_blob_sha": "b41722a6fe6553a6a0edff4d1953576715122d3a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8cf01c3ddc38001043ecbda681588bc0e1dfd2ffa752c68be484d8297d469ade"
+  },
+  {
+   "path": "Images/assembly_step_6.jpg",
+   "bytes": 21305,
+   "git_blob_sha": "174d26c338a5bdbe9692772d52d2740c91aba4c9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9aab1d39e849e46b350b2c93e8cfec508a92ad6d50ba19c670c70d6db2a508bb"
+  },
+  {
+   "path": "Images/assembly_step_7.jpg",
+   "bytes": 177692,
+   "git_blob_sha": "f625d6318f1522446c541bd579cfd019c0b2035a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "55c219b59503d7466a62d9882131a1440028b490ee1a8c8b5b9471cc566085d0"
+  },
+  {
+   "path": "Images/cad_with_parts.jpg",
+   "bytes": 114997,
+   "git_blob_sha": "ce7c449e88a1127cb46a4ce98caf8e93417ec41e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "542f913e362f315658c3ca6d47653f3f7d9f8e9101ae8f6e4080ee6131ede52d"
+  },
+  {
+   "path": "Images/desktop.ini",
+   "bytes": 246,
+   "git_blob_sha": "f585b29544cd53993cf8b796317623a16623446c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "404b905f5dc6a9b1bef20098e9a7f005b0b8e81ac580f07d45e7afb9480ea97f"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 11357,
+   "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+   "path": "README.md",
+   "bytes": 17494,
+   "git_blob_sha": "3d09dba66ddd3dc6a4e33b7a7193b6dbcfb7d835",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e0589421372e6e12bc2e5b9950564f2e0319ad058526ef188cfb92c799eeda85"
+  }
+ ],
+ "all_blob_match": true,
+ "lfs_pointers": [],
+ "symlinks_not_mirrored": []
+}
