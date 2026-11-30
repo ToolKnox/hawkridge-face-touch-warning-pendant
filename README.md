@@ -118,6 +118,7 @@ Keep coin cells and the finished pendant away from small children: a swallowed c
 ## Bill of Material and build guide (PDF)
 
 - **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-face-touch-warning-pendant/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=face-touch-warning-pendant)
 - [Bill of Material (PDF)](docs/Face-Touch%20Warning%20Pendant%20-%20remix%20of%20PULSE%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Face-Touch%20Warning%20Pendant%20-%20remix%20of%20PULSE%20-%20Build%20Guide.pdf)
 
